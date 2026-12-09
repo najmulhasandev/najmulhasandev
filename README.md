@@ -247,25 +247,25 @@ Caregiver booking platform with cascading location selectors (district → sub-d
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/najmulhasandev/najmulhasandev/main/assets/github-activity/stats-dark.svg" />
-    <img width="800" alt="GitHub statistics for najmulhasandev: 685 contributions in the last 12 months; no current streak; longest streak in that period 12 days; 39 public repositories excluding forks; 6 stars on them." src="https://raw.githubusercontent.com/najmulhasandev/najmulhasandev/main/assets/github-activity/stats-light.svg" />
+    <img width="800" alt="GitHub statistics for najmulhasandev: 763 contributions in the last 12 months; current streak 2 days; longest streak in that period 12 days; 40 public repositories excluding forks; 6 stars on them." src="https://raw.githubusercontent.com/najmulhasandev/najmulhasandev/main/assets/github-activity/stats-light.svg" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/najmulhasandev/najmulhasandev/main/assets/github-activity/languages-dark.svg" />
-    <img width="800" alt="Top languages by bytes across owned public repositories: TypeScript 40.1%, JavaScript 37.0%, Kotlin 12.7%, HTML 4.9%, CSS 4.7%, Python 0.5%, other 0.1%." src="https://raw.githubusercontent.com/najmulhasandev/najmulhasandev/main/assets/github-activity/languages-light.svg" />
+    <img width="800" alt="Top languages by bytes across owned public repositories: JavaScript 42.5%, TypeScript 36.4%, Kotlin 11.5%, HTML 4.5%, CSS 4.4%, Python 0.5%, other 0.1%." src="https://raw.githubusercontent.com/najmulhasandev/najmulhasandev/main/assets/github-activity/languages-light.svg" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/najmulhasandev/najmulhasandev/main/assets/github-activity/heatmap-dark.svg" />
-    <img width="800" alt="Contribution heatmap for the last 12 months: active on 99 days; busiest day Mar 14, 2026 with 40 contributions. Each cell is one day." src="https://raw.githubusercontent.com/najmulhasandev/najmulhasandev/main/assets/github-activity/heatmap-light.svg" />
+    <img width="800" alt="Contribution heatmap for the last 12 months: active on 101 days; busiest day Dec 9, 2026 with 77 contributions. Each cell is one day." src="https://raw.githubusercontent.com/najmulhasandev/najmulhasandev/main/assets/github-activity/heatmap-light.svg" />
   </picture>
 </p>
 
-<p align="center"><sub>Last 12 months · today counts toward the streak once it has activity · Source: GitHub, updated 2026-12-08 01:54 UTC</sub></p>
+<p align="center"><sub>Last 12 months · today counts toward the streak once it has activity · Source: GitHub, updated 2026-12-09 03:43 UTC</sub></p>
 <!-- github-activity:end -->
 
 </div>
