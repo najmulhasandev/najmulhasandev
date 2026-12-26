@@ -254,7 +254,7 @@ Caregiver booking platform with cascading location selectors (district → sub-d
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/najmulhasandev/najmulhasandev/main/assets/github-activity/languages-dark.svg" />
-    <img width="800" alt="Top languages by bytes across owned public repositories: JavaScript 42.4%, TypeScript 36.5%, Kotlin 11.6%, CSS 4.6%, HTML 4.5%, Python 0.5%, other 0.1%." src="https://raw.githubusercontent.com/najmulhasandev/najmulhasandev/main/assets/github-activity/languages-light.svg" />
+    <img width="800" alt="Top languages by bytes across owned public repositories: JavaScript 42.3%, TypeScript 36.4%, Kotlin 11.6%, CSS 4.6%, HTML 4.5%, Python 0.5%, other 0.1%." src="https://raw.githubusercontent.com/najmulhasandev/najmulhasandev/main/assets/github-activity/languages-light.svg" />
   </picture>
 </p>
 
@@ -265,7 +265,7 @@ Caregiver booking platform with cascading location selectors (district → sub-d
   </picture>
 </p>
 
-<p align="center"><sub>Last 12 months · today counts toward the streak once it has activity · Source: GitHub, updated 2026-12-26 05:45 UTC</sub></p>
+<p align="center"><sub>Last 12 months · today counts toward the streak once it has activity · Source: GitHub, updated 2026-12-26 21:43 UTC</sub></p>
 <!-- github-activity:end -->
 
 </div>
